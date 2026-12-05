@@ -1,16 +1,31 @@
-## Hi there 👋
+# Hi, I'm Keita 👋
 
-<!--
-**utataneapp/utataneapp** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Independent developer and creator of UTATANE.
 
-Here are some ideas to get you started:
+I build iOS apps, web applications, and interactive
+games that make everyday life more enjoyable.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 My Projects
+
+- [UTATANE APPS](https://utatane-apps.web.app/) — Mobile apps and web services
+- [UTATANE PLAY](https://utatane-play.web.app/) — Interactive web games
+- [App Store](https://apps.apple.com/jp/developer/keita-suzuki/id1620148819) — Published iOS applications
+- [UTATANE Lab](https://note.com/utatane_lab) — Insights on indie development and AI
+
+## 🛠️ Technologies
+
+- React / React Native
+- TypeScript / JavaScript
+- Firebase / Google Cloud
+- AI-assisted development
+
+## 🎯 Current Focus
+
+- Building useful and enjoyable digital products
+- Improving user experience
+- AI-powered development and automation
+- Growing an independent app business
+
+## 🌐 Connect
+
+- [X / Twitter](https://x.com/utataneapp)
